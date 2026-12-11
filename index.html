@@ -18,7 +18,7 @@
   <meta http-equiv="Pragma" content="no-cache"/>
   <meta http-equiv="Expires" content="0"/>
 
-  <title>Sangyeon Park</title>
+  <title>Home | Sangyeon Park</title>
 
   <meta name="author" content="Sangyeon Park">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -69,40 +69,6 @@
         color: orange;
         font-weight: bold;
       }
-    .lang-btn-wrapper {
-      position: relative;
-      height: 0;
-    }
-    .lang-btn {
-      position: absolute;
-      top: 15px;
-      right: 0;
-      background: none;
-      border: 1.5px solid #1772d0;
-      color: #1772d0;
-      cursor: pointer;
-      font-size: 13px;
-      padding: 4px 12px;
-      border-radius: 4px;
-      font-family: inherit;
-      z-index: 1000;
-      transition: background 0.2s, color 0.2s;
-    }
-    .lang-btn:hover {
-      background: #1772d0;
-      color: white;
-    }
-    .name-title-wrapper {
-      text-align: left !important;
-    }
-    .row > .name-column:first-child {
-      margin-left: 0 !important;
-    }
-    @media (max-width: 600px) {
-      .name-column .name-title-wrapper {
-        margin-top: 40px;
-      }
-    }
     .summary-toggle {
       background: none;
       border: none;
@@ -143,19 +109,16 @@
 </head>
 
 <body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="site-nav-link" href="index.html" aria-current="page">Home</a>
+      <a class="site-nav-link" href="projects.html">Projects</a>
+      <span class="nav-language">
+        <button class="lang-btn" id="lang-toggle" type="button">Korean</button>
+      </span>
+    </nav>
+  </header>
   <div class="container">
-    <div class="lang-btn-wrapper">
-      <button class="lang-btn" id="lang-toggle">Korean</button>
-    </div>
-    <div class="row" style="margin-top: 10px;">
-      <div class="col-sm-4 name-column" style="min-width: 266px;">
-        <p class="name-title-wrapper" style="text-align:left">
-          <name style="white-space: nowrap;">Sangyeon Park (박상연)</name>
-        </p>
-      </div>
-      <div class="col-sm-8 name-column text-right" style="min-width: 266px; margin-top: 10px">
-      </div>
-    </div>
     <div class="row common-rows">
 
       <div class="col-xs-12 col-sm-8 personal-column">
@@ -471,7 +434,7 @@
     </div>
     <div class="row common-rows" style="margin-left:-3.5%">
       <ul style="margin-bottom:0; padding-left:20px;">
-        <li>NeurIPS Reviewer (2026)</li>
+        <li>NeurIPS Top Reviewer (2026)</li>
       </ul>
     </div>
   </div>
