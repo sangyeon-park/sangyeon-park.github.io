@@ -19,22 +19,52 @@
     </nav>
   </header>
   <main class="container">
-    <h1 class="h5" style="margin-top: 10px;">Projects</h1>
+    <div class="row section-heading-rows">
+      <h1 class="h5">Projects</h1>
+    </div>
+
+    <article class="row common-rows project-entry">
+      <div class="col-xs-12 custom-col-sm-3 left-column">
+        <a class="project-image-link" href="flashgame-rl.html" aria-label="FlashGame-RL"><img class="project-thumbnail" src="pictures/flashgame-collage.svg" alt="Walk the Stork, Struggling, QWOP, and Pikachu Volleyball screenshots" loading="lazy"></a>
+      </div>
+      <div class="col-xs-12 col-sm-9 right-column">
+        <div class="project-heading">
+          <h2 class="project-title"><a class="project-title-link" href="flashgame-rl.html">FlashGame-RL</a></h2>
+          <div class="project-period"><em>2026.09 - Present</em></div>
+        </div>
+        <p class="project-description" data-i18n="flashgame-description">Reverse engineering of familiar mini-games into simulators and reinforcement learning agent training</p>
+        <p class="project-links"><a href="https://github.com/sangyeon-park/FlashGame-RL" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="row common-rows project-entry">
+      <div class="col-xs-12 custom-col-sm-3 left-column">
+        <a class="project-image-link" href="quickstar-image-slicer.html" aria-label="QuickStar Image Slicer"><img class="project-thumbnail" src="pictures/quickstar-example.png" alt="QuickStar panel with one image arranged across multiple buttons" loading="lazy"></a>
+      </div>
+      <div class="col-xs-12 col-sm-9 right-column">
+        <div class="project-heading">
+          <h2 class="project-title"><a class="project-title-link" href="quickstar-image-slicer.html">QuickStar Image Slicer</a></h2>
+          <div class="project-period"><em>2026.05</em></div>
+        </div>
+        <p class="project-description" data-i18n="quickstar-description">An image-slicing tool for dividing a single image across individual buttons in Samsung Good Lock QuickStar on Galaxy smartphones</p>
+        <p class="project-links"><a href="https://github.com/sangyeon-park/Image-Slicer-for-QuickStar" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </article>
+
+    <article class="row common-rows project-entry">
+      <div class="col-xs-12 custom-col-sm-3 left-column">
+        <a class="project-image-link" href="connect4-for-windows.html" aria-label="Connect 4 for Windows"><img class="project-thumbnail" src="pictures/connect4.png" alt="Connect 4 for Windows menu, gameplay, result, and review screens" loading="lazy"></a>
+      </div>
+      <div class="col-xs-12 col-sm-9 right-column">
+        <div class="project-heading">
+          <h2 class="project-title"><a class="project-title-link" href="connect4-for-windows.html">Connect 4 for Windows</a></h2>
+          <div class="project-period"><em>2023.07 - 2023.08</em></div>
+        </div>
+        <p class="project-description" data-i18n="connect4-description">Development and release of a Windows Connect 4 application featuring reinforcement learning agents at three difficulty levels</p>
+        <p class="project-links"><a href="https://github.com/sangyeon-park/Connect-4-RL" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </article>
   </main>
-  <script>
-    let currentLang = localStorage.getItem('lang') || 'en';
-
-    function applyLanguage(lang) {
-      document.documentElement.lang = lang;
-      document.getElementById('lang-toggle').textContent = lang === 'en' ? 'Korean' : 'English';
-      localStorage.setItem('lang', lang);
-      currentLang = lang;
-    }
-
-    document.getElementById('lang-toggle').addEventListener('click', function() {
-      applyLanguage(currentLang === 'en' ? 'ko' : 'en');
-    });
-    applyLanguage(currentLang);
-  </script>
+  <script src="project-language.js"></script>
 </body>
 </html>

@@ -113,6 +113,11 @@ body {
 }
 
 .lang-btn {
+  box-sizing: border-box;
+  width: 80px;
+  height: 32px;
+  flex-shrink: 0;
+  line-height: 20px;
   background: none;
   border: 1.5px solid #1772d0;
   color: #1772d0;
@@ -282,6 +287,97 @@ span.highlight {
 .common-rows {
   margin-top: 10px;
   margin-bottom: 10px;
+}
+
+.project-entry {
+  margin-top: 4%;
+  margin-bottom: 24px;
+}
+
+.project-title {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.project-image-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #f7f7f7;
+  border: 1px solid #eee;
+}
+
+.project-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.project-heading > h1 {
+  margin-bottom: 0;
+}
+
+.project-period {
+  margin-left: auto;
+  font-size: 14px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.project-image-link {
+  display: block;
+}
+
+.project-thumbnail {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+.project-detail-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  max-height: 440px;
+  object-fit: contain;
+  margin: 20px auto;
+}
+
+.project-links {
+  margin: 6px 0 0;
+}
+
+.project-title-link {
+  color: inherit;
+  font-weight: inherit;
+}
+
+.project-image-link:focus-visible {
+  outline: 2px solid #1772d0;
+  outline-offset: 3px;
+}
+
+.project-detail {
+  padding-top: 10px;
+}
+
+.project-motivation {
+  margin-top: 32px;
+}
+
+.project-motivation-content {
+  min-height: 120px;
+}
+
+.project-description {
+  margin-top: 6px;
+  margin-bottom: 0;
+  line-height: 1.5;
 }
 
 .section-heading-rows {
