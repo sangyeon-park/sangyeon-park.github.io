@@ -177,9 +177,11 @@ papertitle {
   font-weight: 700
 }
 
-name {
+.profile-name {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
+  font-weight: 400;
+  margin: 0 0 16px;
 }
 
 .one {
