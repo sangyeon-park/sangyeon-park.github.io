@@ -169,6 +169,33 @@
       <a href="javascript:void(0)" class="filter-btn" data-filter="all">All</a>
     </div>
 
+    <div class="row common-rows publication-entry selected-publication" style="margin-top: 4%">
+      <div class="col-xs-12 custom-col-sm-3 left-column">
+        <img src="pictures/nglu-block.png" class="paper-images" alt="N-GLU Block diagram with two normalized projection branches and a Swish gate">
+      </div>
+      <div class="col-xs-12 col-sm-9 right-column" style="margin-top: -1%">
+        <br>
+        <papertitle>
+          Compute Efficient Deep Reinforcement Learning via Normalized GLU Block
+        </papertitle>
+        <br>
+        <a href="https://isaac7778.github.io/">Isaac Han</a>,
+        <strong>Sangyeon Park</strong>,
+        <a href="https://i-am-proto.github.io/">Donghu Kim</a>,
+        <a href="https://joonleesky.github.io/">Hojoon Lee</a>,
+        <a href="https://cilab.gist.ac.kr/hp/people/#professor">KyungJoong Kim</a>
+        <br>
+        <em>ICLR '27</em>
+        <br>
+        <a href="https://openreview.net/forum?id=mzf9obZdEx">OpenReview</a> /
+        <button type="button" class="summary-toggle" data-i18n="summary-btn" aria-expanded="false" aria-controls="summary-nglu">summary</button>
+        <div class="summary-content" id="summary-nglu" data-i18n="summary-nglu">
+          In massively parallel simulation environments, achieving strong performance within a limited training time is crucial. Larger networks are more expensive to update, while smaller ones have less expressive capacity. We introduce the GLU block, widely used in Transformers and large language models, to reinforcement learning and propose the Normalized GLU (N-GLU) Block to address the resulting training instability. With PQN, the N-GLU Block achieved a median per-game performance improvement of 13.5% over the baseline across 57 Atari games. It also trained faster than the original FastTD3 on HumanoidBench and MuJoCo Playground.
+        </div>
+        <br><br>
+      </div>
+    </div>
+
     <div class="row common-rows publication-entry" style="margin-top: 4%">
       <div class="col-xs-12 custom-col-sm-3 left-column">
           <img src="pictures/PokeAgent_Challenge.png" class="paper-images">
@@ -465,6 +492,7 @@
         'exp-ssu-degree': 'B.S. in Software / Mathematics (GPA: 4.26 / 4.5)',
         'footer': 'Template based on <a href="https://isaac7778.github.io/">Isaac Han\'s website</a>.',
         'summary-btn': 'summary',
+        'summary-nglu': 'In massively parallel simulation environments, achieving strong performance within a limited training time is crucial. Larger networks are more expensive to update, while smaller ones have less expressive capacity. We introduce the GLU block, widely used in Transformers and large language models, to reinforcement learning and propose the Normalized GLU (N-GLU) Block to address the resulting training instability. With PQN, the N-GLU Block achieved a median per-game performance improvement of 13.5% over the baseline across 57 Atari games. It also trained faster than the original FastTD3 on HumanoidBench and MuJoCo Playground.',
         'summary-pokeagent': 'This paper reflects on our experience in the PokeAgent Challenge, a competition for building Pokémon battle agents. I participated as part of Team 4thLesson, which won second place in Track 1: Battling (Gen1OU). We fine-tuned the provided offline RL model by changing the activation function (LReLU → <a href="https://proceedings.mlr.press/v267/park25b.html">AID</a>), replacing the optimizer (AdamW → <a href="https://arxiv.org/abs/2506.15544">Kron</a>), and redesigning the self-play data collection strategy. Further technical details are available in Appendix E.1.3.',
         'summary-scotti': 'We propose SCOTTI, a unified model that jointly predicts 3D human pose, action category, and action progress from foot pressure signals. Instead of learning these three related tasks separately, SCOTTI learns them through a shared representation, leading to improved performance and a richer understanding of human motion from tactile signals alone. We also built a large-scale tactile-visual dataset from 15 participants and showed that this approach generalizes effectively across diverse actions and unseen subjects.',
         'summary-fire': 'Existing reinitialization methods are often sensitive to hyperparameters: weak resets limit adaptation to new data, while strong resets can erase previously learned knowledge. We propose FIRE (Frobenius-Isometry REinitialization), a method that theoretically addresses the stability–plasticity tradeoff. FIRE also showed robust performance without hyperparameter tuning across a variety of settings with shifting data distributions, including vision, language, and reinforcement learning.',
@@ -486,6 +514,7 @@
         'exp-ssu-degree': '소프트웨어학부 / 수학과 학사 (GPA: 4.26 / 4.5)',
         'footer': '<a href="https://isaac7778.github.io/">한이삭님의 웹사이트</a>를 기반으로 제작되었습니다.',
         'summary-btn': 'summary',
+        'summary-nglu': '대규모 병렬 시뮬레이션 환경에서는 제한된 학습 시간 내에 높은 성능을 달성하는 것이 중요합니다. 이 과정에서는 네트워크 규모를 키우면 업데이트 비용이 증가하고, 줄이면 표현력이 저하되는 trade-off가 발생합니다. 본 연구에서는 Transformer와 LLM에서 널리 활용되는 GLU Block을 RL에 도입하고, 이때 발생하는 학습 불안정성을 해결한 N-GLU Block을 제안합니다. 실험 결과, N-GLU Block은 PQN 알고리즘 기반의 Atari 57개 게임에서 기존 모델 대비 게임별 성능 중앙값을 13.5% 향상시켰으며, HumanoidBench 및 MuJoCo Playground 환경에서도 기존 FastTD3 대비 더 빠른 학습 속도를 달성했습니다.',
         'summary-pokeagent': 'Pokemon agent를 만드는 대회인 Pokeagent Challenge에 대한 회고 논문입니다. 저는 4thLesson이라는 팀으로 참석하여 Track1: Battling (Gen1OU) 부문 2위를 수상했습니다. 저희 팀은 주어진 Offline RL 모델을 activation function (LReLU → <a href="https://proceedings.mlr.press/v267/park25b.html">AID</a>), optimizer (AdamW → <a href="https://arxiv.org/abs/2506.15544">Kron</a>), self-play를 위한 데이터 수집 전략을 수정하여 fine-tuning하였으며, 자세한 내용은 해당 논문의 Appendix E.1.3 부분을 참고하시길 바랍니다.',
         'summary-scotti': '발 압력 신호로부터 사람의 3D 자세, 동작 종류, 그리고 동작이 얼마나 진행되었는지를 하나의 모델로 함께 예측하는 SCOTTI를 제안했습니다. 서로 관련된 세 task를 따로 학습하는 대신 shared representation으로 함께 학습해 성능을 높였고, 촉각 신호만으로도 사람의 움직임을 더 풍부하게 이해할 수 있음을 보였습니다. 또한 15명 규모의 대규모 tactile-visual 데이터를 직접 구축해, 이 방식이 다양한 동작과 unseen subject에도 효과적임을 검증했습니다.',
         'summary-fire': '기존 재초기화 기법은 하이퍼파라미터에 민감하여, 약한 리셋은 새 데이터에 대한 적응력이 적고, 강한 리셋은 기존의 지식을 잃는 trade-off가 존재했습니다. 가소성과 안정성의 균형을 이론적으로 해결한 FIRE (Frobenius-Isometry REinitialization)를 제시하며, 학습 중 데이터 분포가 바뀌는 여러 세팅 (Vision, Language, RL)에서도 하이퍼파라미터 없이 견고한 모습을 보였습니다.',
